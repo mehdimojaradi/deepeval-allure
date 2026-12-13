@@ -1,0 +1,19 @@
+{
+  "name": "pytest-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "pytest --alluredir=allure-results --clean-alluredir",
+    "report": "allure open allure-results --port 5050"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "allure": "^3.34.1"
+  }
+}
